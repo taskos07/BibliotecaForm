@@ -1,0 +1,14 @@
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\bin\Debug\net10.0-windows\Biblioteca.exe
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\bin\Debug\net10.0-windows\Biblioteca.deps.json
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\bin\Debug\net10.0-windows\Biblioteca.runtimeconfig.json
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\bin\Debug\net10.0-windows\Biblioteca.dll
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\bin\Debug\net10.0-windows\Biblioteca.pdb
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.AssemblyInfoInputs.cache
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.AssemblyInfo.cs
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.dll
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\refint\Biblioteca.dll
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.pdb
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\Biblioteca.genruntimeconfig.cache
+C:\Users\Windows\RiderProjects\WinFormsApp1\Biblioteca\obj\Debug\net10.0-windows\ref\Biblioteca.dll
